@@ -1,13 +1,33 @@
 {
   "name": "@lazyboy1234/downloader-cli",
   "version": "1.0.0",
-  "description": "Rank movie results, download URLs and magnets, and inspect media from the terminal.",
+  "description": "Zero-dependency Node.js CLI media downloader and ffprobe inspector for terminal workflows and AI coding agents.",
   "license": "MIT",
   "type": "module",
   "engines": { "node": ">=22" },
   "repository": { "type": "git", "url": "git+https://github.com/lazyboy1234/downloader-cli.git" },
   "bin": { "downloader-cli": "src/cli.mjs" },
-  "files": ["src", "LICENSE", "README.md"],
+  "files": ["src", "LICENSE", "README.md", "SKILL.md"],
   "scripts": { "test": "node --test" },
-  "keywords": ["cli", "media", "download", "agent", "json", "aria2"]
+  "keywords": [
+    "cli",
+    "cli-tool",
+    "downloader",
+    "media-downloader",
+    "video-downloader",
+    "movie-downloader",
+    "ai-agents",
+    "agent-tools",
+    "claude-code",
+    "codex",
+    "mcp",
+    "aria2",
+    "bittorrent",
+    "ffmpeg",
+    "ffprobe",
+    "media-analysis",
+    "json",
+    "nodejs",
+    "zero-dependencies"
+  ]
 }

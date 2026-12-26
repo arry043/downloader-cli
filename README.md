@@ -3,9 +3,16 @@
 [![GitHub stars](https://img.shields.io/github/stars/lazyboy1234/downloader-cli?style=flat&color=f2b134)](https://github.com/lazyboy1234/downloader-cli/stargazers)
 [![Latest release](https://img.shields.io/github/v/release/lazyboy1234/downloader-cli?color=238636)](https://github.com/lazyboy1234/downloader-cli/releases/latest)
 [![Node 22+](https://img.shields.io/badge/node-22%2B-3451b2)](https://nodejs.org/)
+[![Zero Dependencies](https://img.shields.io/badge/dependencies-0-238636)](package.json)
 [![License MIT](https://img.shields.io/badge/license-MIT-555)](LICENSE)
 
-Search for a movie, take the top match or choose a result by number, and get the saved path back as JSON. You can also download a direct URL and inspect a local video's streams without opening a player.
+**Zero-dependency Node.js CLI media downloader & `ffprobe` inspector built for terminal workflows and AI coding agents (Claude Code, Codex, shell pipelines).**
+
+Search ranked titles with `--top` or `--pick N`, download resumable HTTP links or magnets in the background, pause/resume byte-exact transfers, and inspect codecs/streams as clean `--json` without opening a GUI.
+
+<p align="center">
+  <img src="docs/demo.svg" width="820" alt="downloader-cli terminal workflow showing search, download, inspect, and background resumable transfer with --json output">
+</p>
 
 ```sh
 downloader-cli search "Night of the Living Dead" --year 1968
@@ -14,11 +21,17 @@ downloader-cli download "Night of the Living Dead" --year 1968 --top --dry-run
 
 ## Install
 
-Requires **Node.js 22 or newer**. Install directly from this repository.
+Requires **Node.js 22 or newer**. Install directly from GitHub (zero npm dependencies):
 
 ```sh
 npm install -g https://github.com/lazyboy1234/downloader-cli/archive/refs/tags/v1.0.0.tar.gz
 downloader-cli doctor
+```
+
+Install the bundled agent skill (`SKILL.md`) for Claude Code, Codex, and other coding agents:
+
+```sh
+npx skills add lazyboy1234/downloader-cli -g
 ```
 
 Search and direct HTTP downloads use Node alone. Movie and magnet transfers require **aria2**. Media inspection uses **ffprobe**, included with FFmpeg.
@@ -93,4 +106,4 @@ npm link
 
 Run `npm test` to check your installation from source. The test suite uses mock search results and local HTTP fixtures. It covers ranking, JSON output, interruption, resume, redirects and filename handling. No npm dependencies or API keys are required.
 
-If this helped your workflow, [star the repository](https://github.com/lazyboy1234/downloader-cli) or [report a reproducible issue](https://github.com/lazyboy1234/downloader-cli/issues).
+If this helped your workflow, [star the repository](https://github.com/lazyboy1234/downloader-cli), check open [`good first issue`](https://github.com/lazyboy1234/downloader-cli/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) tickets ([CONTRIBUTING.md](CONTRIBUTING.md)), or [report a reproducible issue](https://github.com/lazyboy1234/downloader-cli/issues).
