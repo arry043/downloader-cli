@@ -1,0 +1,13 @@
+{
+  "name": "@lazyboy1234/downloader-cli",
+  "version": "1.0.0",
+  "description": "Rank movie results, download URLs and magnets, and inspect media from the terminal.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "repository": { "type": "git", "url": "git+https://github.com/lazyboy1234/downloader-cli.git" },
+  "bin": { "downloader-cli": "src/cli.mjs" },
+  "files": ["src", "LICENSE", "README.md"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["cli", "media", "download", "agent", "json", "aria2"]
+}
